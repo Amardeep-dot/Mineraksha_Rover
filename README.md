@@ -28,6 +28,22 @@
 
 ---
 
+## Hardware Prototype
+
+<p align="center">
+  <img src="Docs/Picture/rover-overview.webp" width="800" alt="Mineraksha Rover">
+</p>
+
+### Prototype Gallery
+
+| Side View | Sensor View | Front View |
+| :---: | :---: | :---: |
+| ![Side View](Docs/Picture/rover-side.webp) | ![Sensor View](Docs/Picture/rover-sensors.webp) | ![Front View](Docs/Picture/rover-front.webp) |
+
+*AI-retouched presentation images of the V1 prototype.*
+
+---
+
 ## Overview
 
 **MINERAKSHA** is a compact robotic scout being developed to help rescue teams understand hazardous environments before sending people inside. It brings together remote mobility, environmental sensing, live video, obstacle awareness, and potential victim detection in a modular rover platform.
