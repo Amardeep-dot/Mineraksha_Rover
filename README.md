@@ -40,7 +40,7 @@
 | :---: | :---: | :---: |
 | ![Side View](Docs/Picture/rover-side.webp) | ![Sensor View](Docs/Picture/rover-sensors.webp) | ![Front View](Docs/Picture/rover-front.webp) |
 
-*AI-retouched presentation images of the V1 prototype.*
+*Images of the V1 prototype.*
 
 ---
 
